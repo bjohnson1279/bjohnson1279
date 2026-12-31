@@ -13,4 +13,5 @@ erp-sync-reconciler	Reconciles order records against ERP snapshots with exact de
 
 These are side projects and proofs of concept, not production systems. I build them with help from AI coding tools, including Claude Code and GitHub Copilot.
 
-LinkedIn
+[[LinkedIn
+](https://www.linkedin.com/in/brent-johnson-672647a6/)](https://www.linkedin.com/in/brent-johnson-672647a6/)
