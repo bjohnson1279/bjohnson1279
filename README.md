@@ -4,7 +4,7 @@ Senior full-stack engineer in Lehi, Utah. 20+ years building web applications, i
 
 Stack: TypeScript, Node.js, React, GraphQL, PHP, Laravel, PostgreSQL, MySQL, AWS (Lambda, EventBridge, CDK, SAM), GitHub Actions
 
--|-
+
 mcp-governance-gateway | Proof of concept: role-based tool access and audit logging in front of an MCP server
 gql-ddd-inventory | Multi-tenant inventory API in TypeScript and GraphQL, using Domain-Driven Design
 php-ddd-inventory | Domain-Driven Design in PHP, with unit and integration tests in GitHub Actions
